@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Sri Jeyam Auto Parts – Madurai's Trusted Spare Parts Dealer</title>
+    <meta name="description"
+        content="Sri Jeyam Auto Parts – Madurai's most trusted automobile spare parts dealer since 2005. Genuine parts, 5.0 rating, open until 9 PM. Call 98421 12392.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="gear-bg" aria-hidden="true">
+        <svg class="gear-1" viewBox="0 0 100 100">
+            <path
+                d="M43.3,0h13.4l2.9,10.8c2.8,0.8,5.5,2,8,3.5l9.8-5.6l9.5,9.5l-5.6,9.8c1.5,2.5,2.7,5.2,3.5,8L96,39v13.4l-11,2.9c-0.8,2.8-2,5.5-3.5,8l5.6,9.8l-9.5,9.5l-9.8-5.6c-2.5,1.5-5.2,2.7-8,3.5L57,96H43.3l-2.9-11c-2.8-0.8-5.5-2-8-3.5l-9.8,5.6l-9.5-9.5l5.6-9.8c-1.5-2.5-2.7-5.2-3.5-8L4,57V43.3l11-2.9c0.8-2.8,2-5.5,3.5-8l-5.6-9.8l9.5-9.5l9.8,5.6c2.5-1.5,5.2-2.7,8-3.5L43.3,0z M50,33c-9.4,0-17,7.6-17,17s7.6,17,17,17s17-7.6,17-17S59.4,33,50,33z" />
+        </svg>
+        <svg class="gear-2" viewBox="0 0 100 100">
+            <path
+                d="M43.3,0h13.4l2.9,10.8c2.8,0.8,5.5,2,8,3.5l9.8-5.6l9.5,9.5l-5.6,9.8c1.5,2.5,2.7,5.2,3.5,8L96,39v13.4l-11,2.9c-0.8,2.8-2,5.5-3.5,8l5.6,9.8l-9.5,9.5l-9.8-5.6c-2.5,1.5-5.2,2.7-8,3.5L57,96H43.3l-2.9-11c-2.8-0.8-5.5-2-8-3.5l-9.8,5.6l-9.5-9.5l5.6-9.8c-1.5-2.5-2.7-5.2-3.5-8L4,57V43.3l11-2.9c0.8-2.8,2-5.5,3.5-8l-5.6-9.8l9.5-9.5l9.8,5.6c2.5-1.5,5.2-2.7,8-3.5L43.3,0z M50,33c-9.4,0-17,7.6-17,17s7.6,17,17,17s17-7.6,17-17S59.4,33,50,33z" />
+        </svg>
+        <svg class="gear-3" viewBox="0 0 100 100">
+            <path
+                d="M43.3,0h13.4l2.9,10.8c2.8,0.8,5.5,2,8,3.5l9.8-5.6l9.5,9.5l-5.6,9.8c1.5,2.5,2.7,5.2,3.5,8L96,39v13.4l-11,2.9c-0.8,2.8-2,5.5-3.5,8l5.6,9.8l-9.5,9.5l-9.8-5.6c-2.5,1.5-5.2,2.7-8,3.5L57,96H43.3l-2.9-11c-2.8-0.8-5.5-2-8-3.5l-9.8,5.6l-9.5-9.5l5.6-9.8c-1.5-2.5-2.7-5.2-3.5-8L4,57V43.3l11-2.9c0.8-2.8,2-5.5,3.5-8l-5.6-9.8l9.5-9.5l9.8,5.6c2.5-1.5,5.2-2.7,8-3.5L43.3,0z M50,33c-9.4,0-17,7.6-17,17s7.6,17,17,17s17-7.6,17-17S59.4,33,50,33z" />
+        </svg>
+        <svg class="gear-4" viewBox="0 0 100 100">
+            <path
+                d="M43.3,0h13.4l2.9,10.8c2.8,0.8,5.5,2,8,3.5l9.8-5.6l9.5,9.5l-5.6,9.8c1.5,2.5,2.7,5.2,3.5,8L96,39v13.4l-11,2.9c-0.8,2.8-2,5.5-3.5,8l5.6,9.8l-9.5,9.5l-9.8-5.6c-2.5,1.5-5.2,2.7-8,3.5L57,96H43.3l-2.9-11c-2.8-0.8-5.5-2-8-3.5l-9.8,5.6l-9.5-9.5l5.6-9.8c-1.5-2.5-2.7-5.2-3.5-8L4,57V43.3l11-2.9c0.8-2.8,2-5.5,3.5-8l-5.6-9.8l9.5-9.5l9.8,5.6c2.5-1.5,5.2-2.7,8-3.5L43.3,0z M50,33c-9.4,0-17,7.6-17,17s7.6,17,17,17s17-7.6,17-17S59.4,33,50,33z" />
+        </svg>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-icon"><i class="fas fa-cog"></i></div>
+                    Sri Jeyam <span>Auto Parts</span>
+                </a>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="header-contact">
+                <a href="tel:9842112392"><i class="fas fa-phone"></i> 98421 12392</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HERO ==================== -->
+        <section class="hero-video-section">
+            <div class="video-container">
+                <video autoplay muted loop playsinline>
+                    <source
+                        src="https://assets.mixkit.co/videos/preview/mixkit-car-engine-close-up-vivid-lighting-42861-large.mp4"
+                        type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="badge-row">
+                    <span class="badge badge-blue"><i class="fas fa-award"></i> Est. 2005</span>
+                    <span class="badge badge-yellow"><i class="fas fa-star"></i> 5.0 Rating</span>
+                    <span class="badge badge-red"><i class="fas fa-map-marker-alt"></i> Madurai</span>
+                </div>
+
+                <h1>Sri Jeyam <span class="highlight-ylw">Auto Parts</span></h1>
+                <p>Madurai's Most Trusted Destination for Genuine Automobile Spare Parts. Premium quality solutions for
+                    every vehicle make and model — since 2005.</p>
+
+                <div class="rating-display">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span>5.0 Star Rating · 21 Years of Trust</span>
+                </div>
+
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-yellow"><i class="fas fa-paper-plane"></i> Enquire Now</a>
+                    <a href="https://wa.me/919842112392" class="btn btn-whatsapp" target="_blank"><i
+                            class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                    <a href="services.html" class="btn btn-outline-blue"
+                        style="border-color:rgba(255,255,255,.5);color:#fff;"><i class="fas fa-th-large"></i> View
+                        Products</a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- ==================== STATS BAR ==================== -->
+        <div class="stats-bar">
+            <div class="container">
+                <div class="stat-pill">
+                    <div class="num">21+</div>
+                    <div class="lbl">Years in Business</div>
+                </div>
+                <div class="stat-pill">
+                    <div class="num">10K+</div>
+                    <div class="lbl">Happy Customers</div>
+                </div>
+                <div class="stat-pill">
+                    <div class="num">5.0</div>
+                    <div class="lbl">Star Rating</div>
+                </div>
+                <div class="stat-pill">
+                    <div class="num">9PM</div>
+                    <div class="lbl">Open Until Daily</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== WHY CHOOSE US ==================== -->
+        <section class="section-pad" style="background:var(--off-white);">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag tag-blue">Why Choose Us</span>
+                    <h2>Madurai's <span class="highlight">Best</span> Auto Parts Dealer</h2>
+                    <p>We combine 21 years of expertise with a commitment to quality and unbeatable service.</p>
+                    <span class="title-line"></span>
+                </div>
+                <div class="grid-3">
+                    <div class="info-card card-border-blue reveal">
+                        <div class="card-icon icon-blue"><i class="fas fa-shield-alt"></i></div>
+                        <h3>100% Genuine Parts</h3>
+                        <p>Every part is verified from top certified automotive manufacturers. No counterfeits, ever.
+                        </p>
+                    </div>
+                    <div class="info-card card-border-red reveal rd-1">
+                        <div class="card-icon icon-red"><i class="fas fa-history"></i></div>
+                        <h3>21 Years Experience</h3>
+                        <p>Serving Madurai's drivers since 2005 with expertise, dedication, and reliability.</p>
+                    </div>
+                    <div class="info-card card-border-yellow reveal rd-2">
+                        <div class="card-icon icon-yellow"><i class="fas fa-clock"></i></div>
+                        <h3>Open Until 9 PM</h3>
+                        <p>We're always here — including weekends — for all your emergency spare parts needs.</p>
+                    </div>
+                    <div class="info-card card-border-blue reveal rd-1">
+                        <div class="card-icon icon-blue"><i class="fas fa-tags"></i></div>
+                        <h3>Best Prices</h3>
+                        <p>Competitive and transparent pricing without compromising product quality.</p>
+                    </div>
+                    <div class="info-card card-border-red reveal rd-2">
+                        <div class="card-icon icon-red"><i class="fas fa-truck"></i></div>
+                        <h3>Huge Stock</h3>
+                        <p>Extensive inventory for all vehicle makes and models — in stock and ready to go.</p>
+                    </div>
+                    <div class="info-card card-border-yellow reveal rd-3">
+                        <div class="card-icon icon-yellow"><i class="fas fa-headset"></i></div>
+                        <h3>Expert Support</h3>
+                        <p>Friendly technical guidance from our trained professionals on every visit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== STRIPE DIVIDER ==================== -->
+        <div class="stripe-divider"></div>
+
+        <!-- ==================== CTA SECTION ==================== -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <h2>Need a Spare Part? <span style="color:var(--yellow-main)">We Have It!</span></h2>
+                    <p>Call or WhatsApp us right now to check availability, get pricing, and place your order.</p>
+                    <div class="cta-btns">
+                        <a href="tel:9842112392" class="btn btn-yellow btn-lg"><i class="fas fa-phone"></i> +91 98421
+                            12392</a>
+                        <a href="https://wa.me/919842112392" class="btn btn-whatsapp btn-lg" target="_blank"><i
+                                class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                        <a href="services.html" class="btn btn-outline-blue btn-lg"
+                            style="border-color:rgba(255,255,255,.4);color:#fff;"><i class="fas fa-search"></i> Browse
+                            Products</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Sri Jeyam <span>Auto Parts</span></h3>
+                    <p>Dealer in all types of Automobile Spare Parts. Premium quality and 21 years of customer trust in
+                        Madurai, Tamil Nadu.</p>
+                    <div class="contact-box">
+                        <p><i class="fas fa-phone"></i> +91 98421 12392, 98421 12393</p>
+                        <p><i class="fas fa-location-dot"></i> Opp. Kamuthi Nadar Mahal, Viraganur, Madurai – 625009</p>
+                        <p><i class="fas fa-clock"></i> Mon – Sun: 9:00 AM – 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919842112392" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <p class="verified-badge mt-2">Verified Dealer</p>
+                    <p style="color:rgba(255,255,255,.45); font-size:.82rem; margin-top:.8rem;">
+                        <i class="fas fa-map-marker-alt" style="color:var(--yellow-main); margin-right:.35rem;"></i>
+                        Madurai, Tamil Nadu, India
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Sri Jeyam Auto Parts. All Rights Reserved. Designed for Excellence.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919842112392" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
